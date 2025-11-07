@@ -15,9 +15,13 @@ It includes a **Jupyter Notebook** for model training and a **command-line scrip
 - Data loading & preprocessing via `tensorflow_datasets`  
 - Model training, evaluation, and saving (`.h5` format)  
 - Command-line prediction script (`predict.py`)  
-- Visualization of top-5 predicted flower classes  
+- Visualization of top-5 predicted flower classes
 
----
+| Dataset    | Accuracy |
+| ---------- | -------- |
+| Training   | ~90%     |
+| Validation | ~85%     |
+| Test       | ~83%     |
 
-## 🧩 Project Files
+
 
